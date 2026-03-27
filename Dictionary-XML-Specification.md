@@ -74,9 +74,7 @@ Translation variant. CSS-driven area, which always shows before a definition and
 
 ---
 
----
-
-**<see>**
+**`<see>`**
 
 One term that is related to the current term.
 
@@ -91,7 +89,7 @@ Contents:
 
 ---
 
-**<syn>**
+**`<syn>`**
 
 One synonym term for the current term.
 
@@ -106,7 +104,7 @@ Contents:
 
 ---
 
-**<src>**
+**`<src>`**
 
 The source of information for definition. Can be a name, HTML-code, E-mail address, etc.
 
@@ -121,7 +119,7 @@ Contents:
 
 ---
 
-**<xref>**
+**`<xref>`**
 
 Link to another term, works within the current dictionary.
 
