@@ -177,6 +177,7 @@ Accent, emphasis. Makes a word accented.
 
 ```xml
 t<stress>e</stress>l<stress>e</stress>fone
+
 <stress>a</stress>ny <stress>w</stress><stress>o</stress><stress>r</stress><stress>d</stress>
 ```
 
@@ -184,5 +185,39 @@ rendered as:
 
 ```
 téléfone
+
 ány ẃóŕd́
 ```
+
+
+## Attributes
+
+### Optional and required attributes
+
+**lang**
+
+Attribute for an additional purpose. Language name, for example. Optional.
+
+Value description:
+: Conditional name for language, abbreviation or anything else, that can be used to mark out a text. Examples:
+
+
+```xml
+<abbr lang="v.tr."><![CDATA[to beat]]></abbr>
+<abbr lang="playing time"><![CDATA[00:32:01]]></abbr>
+<trns lang="Sw."><![CDATA[fabriker]]></trns>
+```
+
+renders as:
+
+***v.tr.*** to beat
+
+***playing time*** 00:32:01
+
+***Sw.*** fabriker
+
+Used in:
+: <abbr>, <trns>
+
+*[v.tr.]: transitive verb
+*[Sw.]: Swedish
