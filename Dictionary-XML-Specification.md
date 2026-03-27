@@ -194,7 +194,7 @@ téléfone
 
 ### Optional and required attributes
 
-**lang**
+**`lang`**
 
 Attribute for an additional purpose. Language name, for example. Optional.
 
