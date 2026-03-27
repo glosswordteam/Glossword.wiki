@@ -73,3 +73,63 @@ Translation variant. CSS-driven area, which always shows before a definition and
 - **Contents:** Plain text.
 
 ---
+
+---
+
+**<see>**
+
+One term that is related to the current term.
+
+Required attributes:
+: None
+
+Optional attributes
+: link
+
+Contents:
+: Plain Text.
+
+---
+
+**<syn>**
+
+One synonym term for the current term.
+
+Required attributes:
+: None
+
+Optional attributes
+: link
+
+Contents:
+: Plain Text.
+
+---
+
+**<src>**
+
+The source of information for definition. Can be a name, HTML-code, E-mail address, etc.
+
+Required attributes:
+: None
+
+Optional attributes
+: None
+
+Contents:
+: Text.
+
+---
+
+**<xref>**
+
+Link to another term, works within the current dictionary.
+
+Required attributes:
+: link
+
+Optional attributes
+: None
+
+Contents:
+: Plain Text.
