@@ -217,7 +217,52 @@ renders as:
 ***Sw.*** fabriker
 
 Used in:
-: <abbr>, <trns>
+: `<abbr>`, `<trns>`
 
 *[v.tr.]: transitive verb
 *[Sw.]: Swedish
+
+---
+
+**`uri`**
+
+Uniform Resource Identifier (URI). Optional.
+
+Value description:
+: Attribute value used to construct links to term when SEO-mode is enabled.
+
+Used in:
+: `<term>`
+
+---
+
+**`id`**
+
+Term ID. Optional.
+
+Value description:
+: Primary used for import. If a term with the same Term ID exists, it will be overwritten.
+
+Used in:
+: `<term>`
+
+---
+
+= Sample documents =
+
+== Inuit-English dictionary ==
+
+```xml
+<line>
+	<term><![CDATA[pingasuyortok]]></term>
+	<defn><![CDATA[]]>
+		<abbr lang="Okk."><![CDATA[]]></abbr>
+		<trns><![CDATA[six]]></trns>
+	</defn>
+</line>
+```
+
+
+
+
+
