@@ -78,14 +78,10 @@ Translation variant. CSS-driven area, which always shows before a definition and
 
 One term that is related to the current term.
 
-Required attributes:
-: None
+- **Required attributes:** None
+- **Optional attributes:** `link`
+- **Contents:** Plain text.
 
-Optional attributes
-: link
-
-Contents:
-: Plain Text.
 
 ---
 
@@ -93,14 +89,11 @@ Contents:
 
 One synonym term for the current term.
 
-Required attributes:
-: None
+- **Required attributes:** None
+- **Optional attributes:** `link`
+- **Contents:** Plain text.
 
-Optional attributes
-: link
-
-Contents:
-: Plain Text.
+ 
 
 ---
 
@@ -118,14 +111,11 @@ The source of information for definition. Can be a name, HTML-code, E-mail addre
 
 Link to another term, works within the current dictionary.
 
-Required attributes:
-: link
 
-Optional attributes
-: None
+- **Required attributes:** `link`
+- **Optional attributes:** None  
+- **Contents:** Plain text.
 
-Contents:
-: Plain Text.
 
 ---
 
@@ -148,7 +138,7 @@ Example phrase for a term usage. Zero, one or more.
 		<usg><![CDATA[Lunch is blocked on Phil's arrival.]]></usg>
 	</defn>
 </line>
- 
+ ```
 
 ---
 
@@ -171,8 +161,10 @@ Phonetic transcription, the rule to pronounce. CSS-driven area with extended Uni
     <see link="Assembler"><![CDATA[Assembler]]></see>
   </defn>
 </line>
+```
 
 ---
+
 **`<stress>`**
 
 Accent, emphasis. Makes a word accented.
