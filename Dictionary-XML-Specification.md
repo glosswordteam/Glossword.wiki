@@ -31,3 +31,45 @@ One dictionary entry.
 - **Required attributes:** None  
 - **Optional attributes:** None  
 - **Contents:** One `<term>`, one or more `<defn>`.
+
+### Inline Elements
+
+**`<term>`**
+
+Dictionary term.
+
+- **Required attributes:** None  
+- **Optional attributes:** None  
+- **Contents:** Text.
+
+---
+
+**`<defn>`**
+
+Dictionary definition.
+
+- **Required attributes:** None  
+- **Optional attributes:** None  
+- **Contents:** Text and zero or more of the following elements: `<abbr>`, `<trns>`, `<see>`, `<syn>`, `<src>`, `<xref>`.
+
+---
+
+**`<abbr>`**
+
+Abbreviation. CSS-driven area, which always shows before a definition.
+
+- **Required attributes:** None  
+- **Optional attributes:** `lang`  
+- **Contents:** Plain text.
+
+---
+
+**`<trns>`**
+
+Translation variant. CSS-driven area, which always shows before a definition and after `<abbr>`.
+
+- **Required attributes:** None  
+- **Optional attributes:** `lang`  
+- **Contents:** Plain text.
+
+---
