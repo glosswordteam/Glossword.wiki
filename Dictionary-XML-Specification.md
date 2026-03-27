@@ -224,6 +224,63 @@ Used in:
 
 ---
 
+**`link`**
+
+A hyper link. Optional.
+
+Value description:
+: Common reference in the dictionary.
+
+
+```xml
+<line>
+	<term><![CDATA[NTSC Format]]><term>
+	<defn>
+		<![CDATA[A color television format having 525 scan lines (rows) of resolution at thirty frames per second (30 Hz). Found in American and Japanese DVD, VHS video, television and video games. 29.97 fps.]]>
+		<see link="NTSC"><![CDATA[NTSC]]></see>
+		<see link="PAL format"><![CDATA[PAL format]]></see>
+		<see><![CDATA[<a href="http://">external link</a>]]></see>
+	</defn>
+</line>
+```
+
+```xml
+<defn>
+...which produces extensions like
+<xref link="tar.gz">.tar.gz</xref>,
+<xref link="tar.Z">.tar.z</xref>, and
+<xref link="tgz">.tgz</xref>.
+</defn>
+```
+
+Used in:
+: `<see>`, `<syn>`, `<xref>`
+
+
+---
+
+**`t1`**, **`t2`**, **`t3`**
+
+Alphabetic order. Optional.
+
+Value description:
+: Attribute value used to construct alphabetic order.
+
+
+```xml
+<term t1="E" t2="X" t3="A"><![CDATA[Example]]></term>
+```
+
+Constructs navigation as follows:
+
+E ==> EX ==> EXA ==> Example
+
+Used in:
+: `<term>`
+
+
+---
+
 **`uri`**
 
 Uniform Resource Identifier (URI). Optional.
@@ -261,6 +318,24 @@ Used in:
 	</defn>
 </line>
 ```
+
+
+
+# Sample documents
+
+## Inuit-English dictionary 
+
+```xml
+<line>
+	<term><![CDATA[pingasuyortok]]></term>
+	<defn><![CDATA[]]>
+		<abbr lang="Okk."><![CDATA[]]></abbr>
+		<trns><![CDATA[six]]></trns>
+	</defn>
+</line>
+```
+
+
 
 
 
