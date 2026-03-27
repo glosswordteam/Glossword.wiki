@@ -158,3 +158,28 @@ Contents:
 	</defn>
 </line>
 ```
+
+
+---
+
+**`<trsp>`**
+
+Phonetic transcription, the rule to pronounce. CSS-driven area with extended Unicode font support (such as Arial Unicode MS, Lucida Sans Unicode). Appears before `<trns>` and `<abbr>`. Zero or more.
+
+- **Required attributes:** None  
+- **Optional attributes:** None  
+- **Contents:** Plain text.
+
+**Пример:**
+
+```xml
+<line>
+  <term><![CDATA[Assembler Language]]></term>
+  <defn>
+    <trsp><![CDATA[ə'sɛmblə 'læŋgwɪʤ]]></trsp>
+    <![CDATA[<p>The lowest level programming language, where programmer sets direct instructions for processor in human readable format.</p>]]>
+    <see link="Assembler"><![CDATA[Assembler]]></see>
+  </defn>
+</line>
+
+
