@@ -148,7 +148,7 @@ Example phrase for a term usage. Zero, one or more.
 		<usg><![CDATA[Lunch is blocked on Phil's arrival.]]></usg>
 	</defn>
 </line>
-```
+ 
 
 ---
 
@@ -173,7 +173,6 @@ Phonetic transcription, the rule to pronounce. CSS-driven area with extended Uni
 </line>
 
 ---
-
 **`<stress>`**
 
 Accent, emphasis. Makes a word accented.
@@ -182,14 +181,16 @@ Accent, emphasis. Makes a word accented.
 - **Optional attributes:** None  
 - **Contents:** Plain text.
 
+**Example:**
 
 ```xml
 t<stress>e</stress>l<stress>e</stress>fone
 <stress>a</stress>ny <stress>w</stress><stress>o</stress><stress>r</stress><stress>d</stress>
-
+```
 
 rendered as:
 
-```xml
+```
 téléfone
 ány ẃóŕd́
+```
