@@ -131,3 +131,30 @@ Optional attributes
 
 Contents:
 : Plain Text.
+
+---
+
+**`<usg>`**
+
+Example phrase for a term usage. Zero, one or more.
+
+Required attributes:
+: None
+
+Optional attributes
+: None
+
+Contents:
+: Plain Text.
+
+
+```xml
+<line>
+	<term><![CDATA[block]]><term>
+	<defn>
+		<abbr lang="v.tr."><![CDATA[block on]]></abbr>
+		<![CDATA[<p>To block, waiting for (something).</p>]]>
+		<usg><![CDATA[Lunch is blocked on Phil's arrival.]]></usg>
+	</defn>
+</line>
+```
