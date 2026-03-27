@@ -189,7 +189,6 @@ téléfone
 ány ẃóŕd́
 ```
 
-
 ## Attributes
 
 ### Optional and required attributes
@@ -199,7 +198,7 @@ téléfone
 Attribute for an additional purpose. Language name, for example. Optional.
 
 Value description:
-: Conditional name for language, abbreviation or anything else, that can be used to mark out a text. Examples:
+ Conditional name for language, abbreviation or anything else, that can be used to mark out a text. Examples:
 
 
 ```xml
@@ -217,10 +216,10 @@ renders as:
 ***Sw.*** fabriker
 
 Used in:
-: `<abbr>`, `<trns>`
+ `<abbr>`, `<trns>`
 
-*[v.tr.]: transitive verb
-*[Sw.]: Swedish
+- v.tr. - transitive verb
+- Sw. - Swedish
 
 ---
 
@@ -229,7 +228,7 @@ Used in:
 A hyper link. Optional.
 
 Value description:
-: Common reference in the dictionary.
+ Common reference in the dictionary.
 
 
 ```xml
@@ -254,8 +253,7 @@ Value description:
 ```
 
 Used in:
-: `<see>`, `<syn>`, `<xref>`
-
+ `<see>`, `<syn>`, `<xref>`
 
 ---
 
@@ -264,7 +262,7 @@ Used in:
 Alphabetic order. Optional.
 
 Value description:
-: Attribute value used to construct alphabetic order.
+ Attribute value used to construct alphabetic order.
 
 
 ```xml
@@ -276,7 +274,7 @@ Constructs navigation as follows:
 E ==> EX ==> EXA ==> Example
 
 Used in:
-: `<term>`
+ `<term>`
 
 
 ---
@@ -286,10 +284,10 @@ Used in:
 Uniform Resource Identifier (URI). Optional.
 
 Value description:
-: Attribute value used to construct links to term when SEO-mode is enabled.
+ Attribute value used to construct links to term when SEO-mode is enabled.
 
 Used in:
-: `<term>`
+ `<term>`
 
 ---
 
@@ -298,28 +296,12 @@ Used in:
 Term ID. Optional.
 
 Value description:
-: Primary used for import. If a term with the same Term ID exists, it will be overwritten.
+ Primary used for import. If a term with the same Term ID exists, it will be overwritten.
 
 Used in:
-: `<term>`
+ `<term>`
 
 ---
-
-= Sample documents =
-
-== Inuit-English dictionary ==
-
-```xml
-<line>
-	<term><![CDATA[pingasuyortok]]></term>
-	<defn><![CDATA[]]>
-		<abbr lang="Okk."><![CDATA[]]></abbr>
-		<trns><![CDATA[six]]></trns>
-	</defn>
-</line>
-```
-
-
 
 # Sample documents
 
