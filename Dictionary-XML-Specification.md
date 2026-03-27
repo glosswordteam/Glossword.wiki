@@ -178,24 +178,18 @@ Phonetic transcription, the rule to pronounce. CSS-driven area with extended Uni
 
 Accent, emphasis. Makes a word accented.
 
-Required attributes:
-: None
-
-Optional attributes
-: None
-
-Contents:
-: Plain Text.
+- **Required attributes:** None  
+- **Optional attributes:** None  
+- **Contents:** Plain text.
 
 
 ```xml
 t<stress>e</stress>l<stress>e</stress>fone
 <stress>a</stress>ny <stress>w</stress><stress>o</stress><stress>r</stress><stress>d</stress>
-```
+
 
 rendered as:
 
 ```xml
 téléfone
 ány ẃóŕd́
-```
