@@ -27,7 +27,7 @@ The installer creates one topic, **The list of dictionaries**, so you can create
 
 ## Create a dictionary
 
-Open **Dictionaries → Add**. The form has three groups of fields. Required fields are marked with a red asterisk (**\***).
+Open **Dictionaries → Add**. The form has two groups of fields. Required fields are marked with a red asterisk (**\***).
 
 ### General settings
 
@@ -45,13 +45,11 @@ Open **Dictionaries → Add**. The form has three groups of fields. Required fie
 | **Default language** \* | The language of the dictionary interface. For a multilingual dictionary, keep **As in the system settings**. |
 | **Visual theme** \* | The set of HTML templates used to display the dictionary. Keep **As in the system settings** to use the site-wide theme. |
 
-### System settings
+Click **Save**. Glossword creates the database table for the terms of the dictionary and opens its settings page.
 
-| Field | Description |
-|---|---|
-| **Database table name** \* | The name of the database table where the terms of the dictionary are stored. A unique name is generated automatically, for example `gw_dict_a1b2c3d4`. Use Latin letters and digits only. In most cases keep the generated name. |
+The name of the database table is chosen by Glossword, for example `gw_dict_x2ufh6jr`. You do not need to enter it.
 
-Click **Save**. Glossword creates the database table for the dictionary and opens its settings page.
+> In Glossword 1.8.14 and earlier, the form also has the **Database table name** field in the **System settings** group, with a generated name. Keep the generated name.
 
 ## Configure the dictionary
 
@@ -71,6 +69,7 @@ The most useful options for a new dictionary:
 - **Dictionary elements settings** — the parts of a definition used in this dictionary: transcription, translation, abbreviation, synonyms, see also, source and others. Enabled elements appear in the term editing form.
 - **Settings for internal search engine** — the minimum search string length and stopword filtering.
 - **System settings**
+  - **Database table name** — shown for reference. Starting with Glossword 1.8.15, it cannot be changed.
   - **Assign this dictionary as main page** — open this dictionary instead of the catalog on the main page of the site.
 
 Click **Save** to apply the changes.
