@@ -99,3 +99,6 @@ Open the main page of the site. A published dictionary appears in the catalog un
 - **Published** is checked in the dictionary settings;
 - **Created at** in the system settings of the dictionary is not set to a future date: a dictionary appears on the site only after this date;
 - the topic of the dictionary is active.
+
+
+
